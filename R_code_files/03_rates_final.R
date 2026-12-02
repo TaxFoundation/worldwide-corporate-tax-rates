@@ -105,6 +105,9 @@ all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "COM",] <- 50
 #CUB - Cuba
 all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "CUB",] <- 35
 
+#CUW - Curacao correction
+all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "CUW",] <- 22
+
 #CYP - Cyprus
 all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "CYP",] <- 15
 
@@ -194,6 +197,7 @@ all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "GUY",] <- 25
 #all_years_preliminary[c("2020")][all_years_preliminary$iso_3 == "HND",] <- 30
 #all_years_preliminary[c("2021")][all_years_preliminary$iso_3 == "HND",] <- 30
 #all_years_preliminary[c("2022")][all_years_preliminary$iso_3 == "HND",] <- 30
+all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "HND",] <- 30
 
 #IND- India
 all_years_preliminary[c("2026")][all_years_preliminary$iso_3 == "IND",] <- 30
