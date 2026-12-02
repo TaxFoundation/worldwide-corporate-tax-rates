@@ -1,4 +1,4 @@
-"","country","iso_3","continent","Joined the Pillar Two Statement","2025_IIR","2025_UTPR","2025_QDMTT"
+"","country","iso_3","continent","Joined the Pillar Two Statement","2026_IIR","2026_UTPR","2026_QDMTT"
 "1","Afghanistan","AFG","AS","No",NA,NA,NA
 "2","Aland Islands","ALA","EU","No",NA,NA,NA
 "3","Albania","ALB","EU","Yes","No","No","No"
@@ -37,7 +37,7 @@
 "36","Bulgaria","BGR","EU","Yes","Yes","Yes","Yes"
 "37","Burkina Faso","BFA","AF","No",NA,NA,NA
 "38","Burundi","BDI","AF","No",NA,NA,NA
-"39","Cabo Verde","CPV","AF","Yes","No","No","No"
+"39","Cabo Verde","CPV","AF","Yes","No","No","Yes"
 "40","Cambodia","KHM","AS","No",NA,NA,NA
 "41","Cameroon","CMR","AF","Yes","No","No","No"
 "42","Canada","CAN","NO","Yes","Yes","Yes","Yes"
@@ -103,17 +103,17 @@
 "102","Holy See","VAT","EU","No",NA,NA,NA
 "103","Honduras","HND","NO","Yes","No","No","No"
 "104","Hungary","HUN","EU","Yes","Yes","Yes","Yes"
-"105","Iceland","ISL","EU","Yes","No","No","No"
+"105","Iceland","ISL","EU","Yes","Yes","No","Yes"
 "106","India","IND","AS","Yes","No","No","No"
-"107","Indonesia","IDN","AS","Yes","Yes","No","Yes"
+"107","Indonesia","IDN","AS","Yes","Yes","Yes","Yes"
 "108","Iran (Islamic Republic of)","IRN","AS","No",NA,NA,NA
 "109","Iraq","IRQ","AS","No",NA,NA,NA
 "110","Ireland","IRL","EU","Yes","Yes","Yes","Yes"
 "111","Isle of Man","IMN","EU","Yes","Yes","No","Yes"
-"112","Israel","ISR","AS","Yes","No","No","No"
+"112","Israel","ISR","AS","Yes","No","No","Yes"
 "113","Italy","ITA","EU","Yes","Yes","Yes","Yes"
 "114","Jamaica","JAM","NO","Yes","No","No","No"
-"115","Japan","JPN","AS","Yes","Yes","No","No"
+"115","Japan","JPN","AS","Yes","Yes","Yes","Yes"
 "116","Jersey","JEY","EU","Yes","Yes","No","Yes"
 "117","Jordan","JOR","AS","Yes","No","No","No"
 "118","Kazakhstan","KAZ","AS","Yes","No","No","No"
@@ -144,9 +144,9 @@
 "143","Mayotte","MYT","AF","No",NA,NA,NA
 "144","Mexico","MEX","NO","Yes","No","No","No"
 "145","Micronesia (Federated States of)","FSM","OC","No",NA,NA,NA
-"146","Monaco","MCO","EU","No",NA,NA,NA
+"146","Monaco","MCO","EU","Yes","No","No","No"
 "147","Mongolia","MNG","AS","Yes","No","No","No"
-"148","Montenegro","MNE","EU","Yes","No","No","No"
+"148","Montenegro","MNE","EU","Yes","No","No","Yes"
 "149","Montserrat","MSR","NO","No",NA,NA,NA
 "150","Morocco","MAR","AF","No",NA,NA,NA
 "151","Mozambique","MOZ","AF","No","No","No","No"
@@ -157,10 +157,10 @@
 "156","Netherlands","NLD","EU","Yes","Yes","Yes","Yes"
 "157","Netherlands Antilles","ANT","NO","No",NA,NA,NA
 "158","New Caledonia","NCL","OC","No",NA,NA,NA
-"159","New Zealand","NZL","OC","Yes","Yes","Yes","No"
+"159","New Zealand","NZL","OC","Yes","Yes","Yes","Yes"
 "160","Nicaragua","NIC","NO","No","No","No","No"
 "161","Niger","NER","AF","No",NA,NA,NA
-"162","Nigeria","NGA","AF","No","No","No","No"
+"162","Nigeria","NGA","AF","No","No","No","Yes"
 "163","Niue","NIU","OC","No",NA,NA,NA
 "164","Norfolk Island","NFK","OC","No",NA,NA,NA
 "165","Northern Mariana Islands","MNP","OC","No",NA,NA,NA
@@ -182,7 +182,7 @@
 "181","Republic of Moldova","MDA","EU","No","No","No","No"
 "182","Reunion","REU","AF","No",NA,NA,NA
 "183","Romania","ROU","EU","Yes","Yes","Yes","Yes"
-"184","Russian Federation","RUS","EU","No",NA,NA,NA
+"184","Russian Federation","RUS","EU","No","No","No","Yes"
 "185","Rwanda","RWA","AF","No",NA,NA,NA
 "186","Saint Barthelemy","BLM","NO","No",NA,NA,NA
 "187","Saint Helena","SHN","AF","No",NA,NA,NA
