@@ -5,20 +5,20 @@
 ## General Sources
 ### *Apply to all countries unless otherwise noted.*
 
-### For corporate income tax rates in 2025:
+### For corporate income tax rates in 2026:
 
-* PwC, "Worldwide Tax Summaries - Corporate Taxes," 2025, https://taxsummaries.pwc.com/. 
+* PwC, "Worldwide Tax Summaries - Corporate Taxes," 2026, https://taxsummaries.pwc.com/. 
 
-* OECD, "Corporate income tax statutory and targeted small business rates," updated April 2025.
+* OECD, "Corporate income tax statutory and targeted small business rates," updated July 2026.
 
-* Bloomberg Tax, "Country Guides - Corporate Tax Rates," accessed November 2025, https://www.bloomberglaw.com/product/tax/toc_view_menu/3380.  
+* Bloomberg Tax, "Country Guides - Corporate Tax Rates," accessed November 2026, https://www.bloomberglaw.com/product/tax/toc_view_menu/3380.  
 
-### For corporate income tax rates from 1980 to 2024:
+### For corporate income tax rates from 1980 to 2025:
 
-* Tax Foundation, "data_rates_1980_2024," GitHub, https://github.com/TaxFoundation/worldwide-corporate-tax-rates. Tax Foundation has built this dataset in stages since 2015. These historic rates come from multiple sources: PwC, "Worldwide Tax Summaries - Corporate Taxes," 2010-2020; KPMG, "Corporate Tax Rate Survey," 1998-2003; KPMG, "Corporate tax rates table," 2003-2019; EY, "Worldwide Corporate Tax Guide," 2004-2024; OECD, "Historical Table II.1 - Statutory corporate income tax rate," 1999, http://www.oecd.org/tax/tax-policy/tax-database.htm#C_CorporateCaptial; the University of Michigan - Ross School of Business, "World Tax Database," https://www.bus.umich.edu/otpr/otpr/default.asp; and numerous government websites.
+* Tax Foundation, "data_rates_1980_2025," GitHub, https://github.com/TaxFoundation/worldwide-corporate-tax-rates. Tax Foundation has built this dataset in stages since 2015. These historic rates come from multiple sources: PwC, "Worldwide Tax Summaries - Corporate Taxes," 2010-2025; KPMG, "Corporate Tax Rate Survey," 1998-2003; KPMG, "Corporate tax rates table," 2003-2019; EY, "Worldwide Corporate Tax Guide," 2004-2019; OECD, "Historical Table II.1 - Statutory corporate income tax rate," 1999, http://www.oecd.org/tax/tax-policy/tax-database.htm#C_CorporateCaptial; the University of Michigan - Ross School of Business, "World Tax Database," https://www.bus.umich.edu/otpr/otpr/default.asp; and numerous government websites.
 
 
-## Sources/details on countries that are not part of the OECD datasets or countries that changed their corporate tax rate in 2025 (rates apply to the year 2025 unless otherwise noted)
+## Sources/details on countries that are not part of the OECD datasets or countries that changed their corporate tax rate in 2026 (rates apply to the year 2026 unless otherwise noted)
 
 
 * **AFG - Afghanistan:** Corporate income tax rate of 20 percent. Bloomberg Tax, "Country Guides - Corporate Tax Rates," accessed November 2025, https://www.bloomberglaw.com/product/tax/toc_view_menu/3380.
@@ -265,7 +265,7 @@ British Indian Ocean Territory," https://www.biot.gov.io/wp-content/uploads/The-
 ____________________________________________________
 ## **GROSS DOMESTIC PRODUCT (GDP)**
 
-* The U.S. Department of Agriculture, "International Macroeconomics Data Set - Historical and projected Real Gross Domestic Product (GDP) and Growth Rates of GDP for Baseline Countries/Regions (in billions of 2017 dollars) 1980-2034," Nov. 15, 2024, https://www.ers.usda.gov/data-products/international-macroeconomic-data-set/.
+* The U.S. Department of Agriculture, "International Macroeconomics Data Set - Historical and projected Real Gross Domestic Product (GDP) and Growth Rates of GDP for Baseline Countries/Regions (in billions of 2015 dollars) 1980-2036," Nov. 18, 2026, https://www.ers.usda.gov/data-products/international-macroeconomic-data-set/.
 
 ____________________________________________________
 ## **COUNTRY CODES**

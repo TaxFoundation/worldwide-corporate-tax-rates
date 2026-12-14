@@ -1,5 +1,5 @@
 "ISO3","Country","Continent","Corporate Tax Rate"
-"AFG","Afghanistan","AS",20
+"AFG","Afghanistan","AS",10
 "ALA","Aland Islands","EU",20
 "ALB","Albania","EU",15
 "DZA","Algeria","AF",26
@@ -34,10 +34,10 @@
 "BGR","Bulgaria","EU",10
 "BFA","Burkina Faso","AF",27.5
 "BDI","Burundi","AF",30
-"CPV","Cabo Verde","AF",21.42
+"CPV","Cabo Verde","AF",20.4
 "KHM","Cambodia","AS",20
 "CMR","Cameroon","AF",33
-"CAN","Canada","NO",25.981152
+"CAN","Canada","NO",26
 "CYM","Cayman Islands","NO",0
 "CAF","Central African Republic","AF",30
 "TCD","Chad","AF",35
@@ -54,13 +54,13 @@
 "HRV","Croatia","EU",18
 "CUB","Cuba","NO",35
 "CUW","Curacao","NO",22
-"CYP","Cyprus","EU",12.5
+"CYP","Cyprus","EU",15
 "CZE","Czechia","EU",21
 "COD","Democratic Republic of the Congo","AF",30
 "DNK","Denmark","EU",22
 "DJI","Djibouti","AF",25
 "DMA","Dominica","NO",25
-"DOM","Dominican Republic","NO",27
+"DOM","Dominican Republic","NO",30
 "ECU","Ecuador","SA",25
 "EGY","Egypt","AF",22.5
 "SLV","El Salvador","NO",30
@@ -77,7 +77,7 @@
 "GAB","Gabon","AF",30
 "GMB","Gambia","AF",27
 "GEO","Georgia","AS",15
-"DEU","Germany","EU",30.058462
+"DEU","Germany","EU",30.133026
 "GHA","Ghana","AF",25
 "GIB","Gibraltar","EU",15
 "GRC","Greece","EU",22
@@ -118,7 +118,7 @@
 "LBR","Liberia","AF",25
 "LBY","Libya","AF",20
 "LIE","Liechtenstein","EU",12.5
-"LTU","Lithuania","EU",16
+"LTU","Lithuania","EU",17
 "LUX","Luxembourg","EU",23.87
 "MDG","Madagascar","AF",20
 "MWI","Malawi","AF",30
@@ -134,7 +134,7 @@
 "MNG","Mongolia","AS",25
 "MNE","Montenegro","EU",15
 "MSR","Montserrat","NO",30
-"MAR","Morocco","AF",34
+"MAR","Morocco","AF",35
 "MOZ","Mozambique","AF",32
 "MMR","Myanmar","AS",22
 "NAM","Namibia","AF",30
@@ -157,22 +157,22 @@
 "PER","Peru","SA",29.5
 "PHL","Philippines","AS",25
 "POL","Poland","EU",19
-"PRT","Portugal","EU",30.5
+"PRT","Portugal","EU",29.5
 "PRI","Puerto Rico","NO",37.5
 "QAT","Qatar","AS",10
-"KOR","Republic of Korea","AS",26.4
+"KOR","Republic of Korea","AS",27.5
 "MDA","Republic of Moldova","EU",12
 "ROU","Romania","EU",16
 "RUS","Russian Federation","EU",25
 "RWA","Rwanda","AF",28
 "BLM","Saint Barthelemy","NO",0
 "SHN","Saint Helena","AF",25
-"KNA","Saint Kitts and Nevis","NO",33
+"KNA","Saint Kitts and Nevis","NO",25
 "LCA","Saint Lucia","NO",30
 "MAF","Saint Martin (French Part)","NO",20
 "VCT","Saint Vincent and the Grenadines","NO",28
 "WSM","Samoa","OC",27
-"SMR","San Marino","EU",17
+"SMR","San Marino","EU",18
 "STP","Sao Tome and Principe","AF",25
 "SAU","Saudi Arabia","AS",20
 "SEN","Senegal","AF",30
@@ -194,7 +194,7 @@
 "SUR","Suriname","SA",36
 "SWZ","Swaziland","AF",25
 "SWE","Sweden","EU",20.6
-"CHE","Switzerland","EU",19.607821
+"CHE","Switzerland","EU",19.471871
 "SYR","Syrian Arab Republic","AS",25
 "TWN","Taiwan","AS",20
 "TJK","Tajikistan","AS",18
@@ -214,7 +214,7 @@
 "ARE","United Arab Emirates","AS",9
 "GBR","United Kingdom of Great Britain and Northern Ireland","EU",25
 "TZA","United Republic of Tanzania","AF",30
-"USA","United States of America","NO",25.569714
+"USA","United States of America","NO",25.5285
 "VIR","United States Virgin Islands","NO",23.1
 "URY","Uruguay","SA",25
 "UZB","Uzbekistan","AS",15
